@@ -1,0 +1,7 @@
+streamlit==1.30.0
+openai-whisper==20230314
+pyttsx3==2.90
+speechrecognition==3.9.0
+deep-translator==1.11.1
+pipwin
+pyaudio
